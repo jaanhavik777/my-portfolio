@@ -355,9 +355,8 @@ figure{margin:0;min-width:0}figcaption{text-align:right;font-style:italic;font-s
   background: #fbf7ef;
   box-shadow: 0 8px 18px #28207624;
 }
-.project-grid .pv-current-patchwork {
+.project-grid .card > :is(.pv-current-chordcloud, .pv-current-patchwork) {
   aspect-ratio: auto;
-  min-height: min(70vw, 14rem);
 }
 .preview-patch-banner { position: relative; isolation: isolate; overflow: hidden; padding: .8rem; border-radius: .4rem; background: #282076; color: #fff9ed; }
 .preview-patch-banner span { position: absolute; z-index: -1; right: -.3rem; top: -.5rem; width: 4rem; aspect-ratio: 1; border-radius: .4rem; transform: rotate(-18deg); background: radial-gradient(circle at 20% 10%, #a49bff, #6655d3 72%); }
