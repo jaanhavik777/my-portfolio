@@ -31,7 +31,7 @@ figure{margin:0;min-width:0}figcaption{text-align:right;font-style:italic;font-s
 .stack-list div { background: #dce7f0; }
 .stack-list dt { font-weight: 750; color: var(--ink); }
 .problem, .technical { margin-block: 1.8rem; }
-.problem p, .work-entry > p, .activities p { max-width: 75ch; }
+.work-entry > p, .activities p { max-width: 75ch; }
 @media (max-width: 620px) {
   .metrics, .activities, .stack-list { grid-template-columns: 1fr; }
 }
@@ -250,4 +250,121 @@ figure{margin:0;min-width:0}figcaption{text-align:right;font-style:italic;font-s
 }
 .experience-page .work-entry > p + p {
   margin-top: .85rem;
+}
+
+.pv-patchwork {
+  color: #25233b;
+  background: #f8f6ff;
+}
+.pv-patchwork ul {
+  margin: .65rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.pv-patchwork li {
+  display: flex;
+  justify-content: space-between;
+  gap: .5rem;
+  border-top: 1px solid #dad4ed;
+  padding: .45rem 0;
+}
+.pv-patchwork li span {
+  color: #574483;
+}
+
+.project-grid {
+  gap: clamp(.85rem, 2vw, 1.5rem);
+  margin-top: 0;
+}
+.project-grid .card {
+  padding: clamp(.9rem, 2vw, 1.35rem);
+  gap: .9rem;
+  background: #fff9f4;
+  border: 1px solid #e4d2d6;
+}
+.project-grid .card h2 {
+  font-size: clamp(1.65rem, 3vw, 2.5rem);
+}
+.project-grid .tagline {
+  border: 0;
+  margin: .4rem 0 .65rem;
+  padding: 0;
+  font-style: normal;
+  font-size: 1rem;
+}
+.project-grid .button {
+  padding: .35rem .65rem;
+  font: 650 .9rem/1.25 system-ui, sans-serif;
+}
+.project-grid .actions {
+  gap: .5rem .7rem;
+}
+.project-grid .pv-tracepredict {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: .5rem;
+}
+.project-grid .pv-tracepredict .pv-map {
+  margin-top: .45rem;
+  padding: .35rem;
+}
+.project-grid .pv-tracepredict .pv-login {
+  padding: .45rem;
+}
+.project-grid .pv-tracepredict .pv-field {
+  min-height: 1.15rem;
+  padding: 0;
+}
+
+/* Compact views of the current ChordCloud and Patchwork screens. */
+.pv-current-chordcloud { background: #f7ecd5; color: #203630; }
+.preview-record-banner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 28%;
+  align-items: center;
+  gap: .65rem;
+  padding: .75rem;
+  border-radius: .35rem;
+  background: linear-gradient(115deg, #203630 56%, #659d83);
+  color: #fff1d1;
+}
+.preview-record-banner h3 { font-family: Georgia, serif; }
+.preview-record-banner p { font-size: .75rem; }
+.preview-vinyl {
+  aspect-ratio: 1;
+  border: 2px solid #e6ae68;
+  border-radius: 50%;
+  background: radial-gradient(circle, #233732 0 5%, #e3ad64 6% 24%, transparent 25%),
+    repeating-radial-gradient(circle, #232425 0 3px, #494041 4px 5px);
+}
+.preview-mix-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; margin-top: .5rem; }
+.preview-mix-grid > div { display: grid; align-content: start; gap: .22rem; padding: .4rem; background: #fff9eb; border: 1px solid #c8bda5; border-radius: .3rem; }
+.preview-input { font-size: .7rem; border-bottom: 1px solid #b7a88b; }
+.preview-pill { width: fit-content; padding: .2rem .4rem; border-radius: .25rem; background: #ddd7f6; color: #282076; font-size: .75rem; }
+.pv-current-patchwork {
+  display: grid;
+  place-items: center;
+  padding: clamp(.85rem, 3vw, 2rem);
+  color: #211f29;
+  background: radial-gradient(ellipse at 65% 25%, #eee7fa, #ddd4ed);
+}
+.preview-patch-popup {
+  width: min(100%, 21rem);
+  padding: .65rem;
+  border: 1px solid #d7cce2;
+  border-radius: .75rem;
+  background: #fbf7ef;
+  box-shadow: 0 8px 18px #28207624;
+}
+.project-grid .pv-current-patchwork {
+  aspect-ratio: auto;
+  min-height: min(70vw, 14rem);
+}
+.preview-patch-banner { position: relative; isolation: isolate; overflow: hidden; padding: .8rem; border-radius: .4rem; background: #282076; color: #fff9ed; }
+.preview-patch-banner span { position: absolute; z-index: -1; right: -.3rem; top: -.5rem; width: 4rem; aspect-ratio: 1; border-radius: .4rem; transform: rotate(-18deg); background: radial-gradient(circle at 20% 10%, #a49bff, #6655d3 72%); }
+.preview-patch-controls { display: grid; gap: .3rem; margin: .55rem 0; }
+.preview-patch-controls > div { padding: .3rem 0; border-top: 1px solid #ded7cb; }
+.preview-patch-footer { display: flex; flex-wrap: wrap; gap: .3rem .7rem; color: #3930ac; font-size: .75rem; }
+@media (max-width: 460px) {
+  .preview-mix-grid { font-size: .72rem; }
+  .preview-record-banner { padding: .5rem; }
 }
